@@ -1,0 +1,24 @@
+{
+    "geode": "5.7.1",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "dalingyt.keybind-everywhere",
+    "name": "Keybind Everywhere",
+    "version": "v1.0.0",
+    "developer": "DalingYT",
+    "description": "Use your keyboard everywhere — no more reaching for the mouse!",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "links": {
+        "community": "https://discord.gg/qnWMMKdpJK"
+    },
+    "issues": {
+        "info": "Report issues in the Keybind Everywhere Discord server.",
+        "url": "https://discord.gg/qnWMMKdpJK"
+    }
+}
